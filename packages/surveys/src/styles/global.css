@@ -46,7 +46,7 @@
 
 /* Firefox */
 #fbjs * {
-  scrollbar-width: thin;
+  scrollbar-width: var(--fb-scrollbar-width, thin);
   scrollbar-color: var(--fb-brand-color) transparent;
 }
 
@@ -140,6 +140,7 @@
   --fb-close-btn-color-hover: var(--slate-700);
   --fb-calendar-tile-color: var(--slate-50);
   --fb-border-radius: 8px;
+  --fb-scrollbar-width: thin;
 }
 
 @keyframes shrink-width-to-zero {

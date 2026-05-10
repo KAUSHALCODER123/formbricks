@@ -14,6 +14,7 @@ import {
   ColorField,
   DimensionInput,
   NumberField,
+  SelectField,
   StylingSection,
   TextField,
 } from "@/modules/ui/components/styling-fields";
@@ -269,6 +270,28 @@ export const FormStylingSettings = ({
                 name="inputShadow"
                 label={t("environments.workspace.look.advanced_styling_field_shadow")}
                 description={t("environments.workspace.look.advanced_styling_field_input_shadow_description")}
+              />
+              <SelectField
+                form={form}
+                name="scrollbarWidth"
+                label={t("environments.workspace.look.advanced_styling_field_scrollbar_width")}
+                description={t(
+                  "environments.workspace.look.advanced_styling_field_scrollbar_width_description"
+                )}
+                options={[
+                  {
+                    value: "auto",
+                    label: t("environments.workspace.look.advanced_styling_field_scrollbar_width_auto"),
+                  },
+                  {
+                    value: "thin",
+                    label: t("environments.workspace.look.advanced_styling_field_scrollbar_width_thin"),
+                  },
+                  {
+                    value: "none",
+                    label: t("environments.workspace.look.advanced_styling_field_scrollbar_width_none"),
+                  },
+                ]}
               />
             </div>
           </StylingSection>

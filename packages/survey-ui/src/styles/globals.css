@@ -223,7 +223,7 @@
    --------------------------------------------------------------------------- */
 #fbjs textarea {
   /* Firefox */
-  scrollbar-width: thin;
+  scrollbar-width: var(--fb-scrollbar-width, thin);
   scrollbar-color: hsl(215.4 16.3% 46.9% / 0.3) transparent;
 }
 

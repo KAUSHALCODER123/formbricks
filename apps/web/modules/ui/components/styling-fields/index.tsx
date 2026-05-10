@@ -7,6 +7,7 @@ import React from "react";
 export { ColorField } from "./components/color-field";
 export { DimensionInput } from "./components/dimension-input";
 export { NumberField } from "./components/number-field";
+export { SelectField } from "./components/select-field";
 export { TextField } from "./components/text-field";
 
 interface StylingSectionProps {

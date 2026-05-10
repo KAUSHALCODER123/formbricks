@@ -108,6 +108,7 @@ export const ZBaseStyling = z.object({
   hideProgressBar: z.boolean().nullish(),
   isLogoHidden: z.boolean().nullish(),
   logo: ZLogo.nullish(),
+  scrollbarWidth: z.enum(["auto", "thin", "none"]).nullish(),
 });
 
 export type TBaseStyling = z.infer<typeof ZBaseStyling>;

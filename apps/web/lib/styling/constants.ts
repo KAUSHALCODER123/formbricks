@@ -149,6 +149,7 @@ export const STYLE_DEFAULTS: TProjectStyling = {
   progressTrackHeight: 8,
   progressTrackBgColor: { light: _colors["progressTrackBgColor.light"] },
   progressIndicatorBgColor: { light: _colors["progressIndicatorBgColor.light"] },
+  scrollbarWidth: "thin",
 };
 
 /**

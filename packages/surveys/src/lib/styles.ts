@@ -299,6 +299,7 @@ export const addCustomThemeToDom = ({ styling }: { styling: TProjectStyling | TS
     "progress-indicator-bg-color",
     styling.progressIndicatorBgColor?.light ?? styling.brandColor?.light
   );
+  appendCssVariable("scrollbar-width", styling.scrollbarWidth);
 
   // Close the #fbjs variable block
   cssVariables += "}\n";
